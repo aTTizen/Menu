@@ -1,0 +1,12 @@
+/* Ajustes para las cartas del 5 de diciembre de 2026.
+   Se mantiene css/style.css y sus estilos de contacto y horarios. */
+:root { --proporcion-carta: 1086 / 1536; }
+.zona-burgers  { left: 9%; top: 45.9%; width: 68%; height: 9.2%; }
+.zona-papas    { left: 9%; top: 55.9%; width: 51%; height: 9.3%; }
+.zona-pizzas   { left: 9%; top: 65.9%; width: 52%; height: 9.2%; }
+.zona-cervezas { left: 9%; top: 75.9%; width: 74%; height: 9.3%; }
+.zona-tragos   { left: 9%; top: 86.0%; width: 63%; height: 9.4%; }
+/* En pantallas pequeñas, los accesos fijos no deben tapar la última categoría. */
+@media (max-width: 700px) {
+    body.pagina-portada { padding-bottom: calc(132px + env(safe-area-inset-bottom)); }
+}
