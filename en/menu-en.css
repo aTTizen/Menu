@@ -1,0 +1,9 @@
+/* Hotspots match the English cover; Spanish placement stays unchanged. */
+.portada-en { --proporcion-carta: 1054 / 1492; }
+.portada-en .zona { left: 8%; width: 82%; height: 9.85%; }
+.portada-en .zona-burgers { top: 45.9%; }
+.portada-en .zona-papas { top: 55.95%; }
+.portada-en .zona-pizzas { top: 66%; }
+.portada-en .zona-cervezas { top: 76.05%; }
+.portada-en .zona-tragos { top: 86.1%; }
+.carta-en { --proporcion-carta: 1054 / 1492; }
